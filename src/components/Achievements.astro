@@ -1,0 +1,39 @@
+<section id="achievements" style="padding: 4rem 0;">
+  <h2 class="section-title" data-i18n="ach_title">// Logros y Estadisticas</h2>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem;">
+    <div class="neon-card" style="padding: 1.5rem;">
+      <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(0, 240, 255, 0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+          <i class="fa-brands fa-github" style="color: var(--cyan); font-size: 1.2rem;"></i>
+        </div>
+        <div>
+          <p style="font-family: 'Orbitron', sans-serif; font-size: 0.75rem; color: var(--text-bright); letter-spacing: 1px; margin-bottom: 4px;" data-i18n="ach_github">GITHUB</p>
+          <p style="font-size: 1rem; color: var(--text); font-weight: 600;" data-i18n="ach_github_user">Chichimokers</p>
+        </div>
+      </div>
+      <p style="font-size: 0.9rem; color: var(--text); line-height: 1.8; margin: 0;" data-i18n="ach_repos">15+ repositorios activos (publicos y privados)</p>
+    </div>
+
+    <div class="neon-card" style="padding: 1.5rem;">
+      <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+        <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(255, 0, 170, 0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+          <i class="fa-solid fa-code" style="color: var(--magenta); font-size: 1.2rem;"></i>
+        </div>
+        <div>
+          <p style="font-family: 'Orbitron', sans-serif; font-size: 0.75rem; color: var(--text-bright); letter-spacing: 1px; margin-bottom: 4px;" data-i18n="ach_languages">LENGUAJES PRINCIPALES</p>
+          <p style="font-size: 1rem; color: var(--text); font-weight: 600;" data-i18n="ach_languages_val">JavaScript, TypeScript, Python, C#</p>
+        </div>
+      </div>
+      <p style="font-size: 0.9rem; color: var(--text); line-height: 1.8; margin: 0;" data-i18n="ach_contributions">Contribuciones a proyectos de codigo abierto y colaboraciones internacionales</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (max-width: 768px) {
+    #achievements > div {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>
